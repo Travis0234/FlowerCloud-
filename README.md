@@ -20,7 +20,7 @@
 * **Telegram 频道：** [t.me/flower_cloud](https://t.me/flower_cloud)
 * **实时监控：** [节点在线状态监控](https://stats.uptimerobot.com/kX0l5hnGzz)
 * **行业地位：** 知名电报频道 **“前女友机场测评”** 常年稳居一线，综合实力排名第四。
-* **我的邀请码：** [https://bit.ly/4rPbwhr](https://bit.ly/4rPbwhr)
+* **我的邀请码：** [https://dub.sh/ijaaTM9](https://dub.sh/ijaaTM9)
 * **博客评测：** [【一线】FlowerCloud 花云 专线机场](https://travisblog.qzz.io/article/flowercloud-2026-review)
 
 ---
