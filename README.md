@@ -21,7 +21,7 @@
 * **实时监控：** [节点在线状态监控](https://stats.uptimerobot.com/kX0l5hnGzz)
 * **行业地位：** 知名电报频道 **“前女友机场测评”** 常年稳居一线，综合实力排名第四。
 * **我的邀请码：** [https://dub.sh/ijaaTM9](https://dub.sh/ijaaTM9)
-* **博客评测：** [【一线】FlowerCloud 花云 专线机场](https://travisblog.qzz.io/article/flowercloud-2026-review)
+* 🎁 最新优惠码与测速见博客评测：[【一线】FlowerCloud 花云 专线机场](https://travisblog.qzz.io/article/flowercloud-2026-review)
 
 ---
 
@@ -43,7 +43,9 @@
 ### 📊 性能实测与分析
 
 #### 1. 晚高峰测速表现
-![测速实测](speedtest.png)
+![测速实测](https://www.duyaoss.com/uploaded/20261105_6aec70dceadec.jpg)
+
+测速图来源：毒药（2026.11.02 晚测速，联通）
 
 #### 2. 流媒体解锁报告
 保障 **Disney Plus、Netflix、HBO Max、巴哈姆特动画疯** 等主流平台解锁，几乎实现全流媒体通杀。
