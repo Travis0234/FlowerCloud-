@@ -43,7 +43,7 @@
 ### 📊 性能实测与分析
 
 #### 1. 晚高峰测速表现
-![测速实测](https://www.duyaoss.com/uploaded/20261105_6aec70dceadec.jpg)
+![测速实测](images/flowercloud-speed.jpg)
 
 测速图来源：毒药（2026.11.02 晚测速，联通）
 
