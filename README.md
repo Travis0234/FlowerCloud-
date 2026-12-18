@@ -52,7 +52,9 @@
 ![流媒体解锁](unlock.png)
 
 #### 3. 节点链路分析
-![节点分析](node.png)
+![节点分析](images/flowercloud-node.png)
+
+拓扑图来源：毒药
 
 ---
 
