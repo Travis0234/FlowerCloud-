@@ -14,8 +14,8 @@
 * **实时监控：** [节点在线状态监控](https://stats.uptimerobot.com/kX0l5hnGzz)
 * **行业地位：** 知名电报频道 **“前女友机场测评”** 常年稳居一线，综合实力排名第四。
 * **官网：** [官网](https://api-flowercloud.com/aff.php?aff=16382)
-* **邀请码：** [https://dub.sh/ijaaTM9](https://dub.sh/ijaaTM9)
-* **备用链接：** [备用链接](https://go.travisbreaker34.dpdns.org/flowercloud)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/flowercloud)
+* **备用链接：** [备用链接](https://dub.sh/ijaaTM9)
 * 🎁 最新优惠码与测速见博客评测：[【一线】FlowerCloud 花云 专线机场](https://travisblog.qzz.io/article/flowercloud-2026-review)
 
 ---
